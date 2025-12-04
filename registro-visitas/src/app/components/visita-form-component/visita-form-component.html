@@ -1,0 +1,40 @@
+<h2>Registrar visita</h2>
+
+<form [formGroup]="visitaForm" (ngSubmit)="onSubmit()">
+  <!-- Campo nombre -->
+  <div>
+    <label>Nombre del visitante</label>
+    <input type="text" formControlName="nombre" />
+
+    <!-- Validación campo requerido -->
+    <div *ngIf="f['nombre'].touched && f['nombre'].hasError('required')" style="color:red">
+      El nombre es obligatorio
+    </div>
+  </div>
+
+  <!-- Campo motivo -->
+  <div>
+    <label>Motivo de la visita</label>
+    <input type="text" formControlName="motivo" />
+
+    <!-- Validación campo requerido -->
+    <div *ngIf="f['motivo'].touched && f['motivo'].hasError('required')" style="color:red">
+      El motivo es obligatorio
+    </div>
+  </div>
+
+  <!-- Botón de envío -->
+  <button type="submit" [disabled]="visitaForm.invalid">
+    Guardar visita
+  </button>
+</form>
+
+<!-- Mensaje de éxito -->
+<div *ngIf="mensajeExito" style="color:green; margin-top:10px;">
+  {{ mensajeExito }}
+</div>
+
+<!-- Enlace para ir al listado -->
+<p style="margin-top:20px;">
+  <a routerLink="/visitas">Ver visitas registradas</a>
+</p>

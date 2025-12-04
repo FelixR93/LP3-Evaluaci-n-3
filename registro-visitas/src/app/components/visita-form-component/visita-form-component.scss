@@ -1,0 +1,58 @@
+/* Contenedor del formulario */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 350px;
+  margin: auto; /* Centra el formulario */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Etiquetas */
+label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Inputs */
+input[type="text"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+/* Input al estar enfocado */
+input:focus {
+  border-color: #0066aa;
+  outline: none;
+}
+
+/* Botón */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #0066aa;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+  background-color: #004f80;
+}
+
+/* Mensaje de éxito */
+div[style*="green"] {
+  text-align: center;
+  font-weight: bold;
+}

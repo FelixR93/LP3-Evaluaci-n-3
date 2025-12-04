@@ -1,0 +1,32 @@
+/* Fuente general y reset básico */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px;
+  background: #f5f5f5;
+  color: #333;
+}
+
+/* Título principal */
+h1 {
+  text-align: center;
+  color: #0066aa;
+  margin-bottom: 30px;
+}
+
+/* Estilos para navegación */
+nav a {
+  text-decoration: none;
+  color: #0066aa;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Clase activa de Angular Router */
+.active {
+  color: #003366;
+  text-decoration: underline;
+}

@@ -1,0 +1,27 @@
+<h2>Visitas registradas</h2>
+
+<table border="1" cellpadding="5" *ngIf="visitas.length > 0; else noHayVisitas">
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Motivo</th>
+      <th>Fecha de registro</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let visita of visitas">
+      <td>{{ visita.nombre }}</td>
+      <td>{{ visita.motivo }}</td>
+      <td>{{ visita.createdAt | date:'short' }}</td>
+    </tr>
+  </tbody>
+</table>
+
+<ng-template #noHayVisitas>
+  <p>No hay visitas registradas aún.</p>
+</ng-template>
+
+<!-- Enlace para ir al formulario -->
+<p style="margin-top:20px;">
+  <a routerLink="/visitas/nueva">Registrar nueva visita</a>
+</p>
